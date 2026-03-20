@@ -1,2 +1,3 @@
-# mini-knowledge-base-a879
-Automated issue comment bot repository
+# Mini Knowledge Base A879
+
+Automated issue comment bot repository.
